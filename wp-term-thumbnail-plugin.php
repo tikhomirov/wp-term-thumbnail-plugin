@@ -4,7 +4,7 @@
  * Plugin Name:  Taxonomy Thumbnail
  * Plugin URL:   https://rwsite.ru
  * Description:  Taxonomy Thumbnail + Default Post Taxonomy Thumbnail. The plugin adds the ability to upload images for custom taxonomies.
- * Version:      1.0.7
+ * Version:      1.0.8
  * Text Domain:  wp-term-thumbnail
  * Domain Path:  /languages
  * Author:       Aleksei Tikhomirov

@@ -198,14 +198,10 @@ class TermThumbnail
     {
         if (isset($_POST['taxonomy_image'])) {
             update_term_meta($term_id, 'default_cover', (int) ($_POST['taxonomy_image']));
-        } else {
-            delete_term_meta($term_id, 'default_cover');
         }
 
         if (isset($_POST['term_image_id'])) {
             update_term_meta($term_id, 'term_image_id', (int) ($_POST['term_image_id']));
-        } else {
-            delete_term_meta($term_id, 'term_image_id');
         }
     }
 
