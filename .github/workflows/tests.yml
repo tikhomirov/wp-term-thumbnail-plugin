@@ -1,0 +1,14 @@
+name: PHP regressions
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          coverage: none
+      - run: php tests/featured-image-priority.php
+      - run: php tests/thumbnail-integration.php
+      - run: php tests/term-image-save.php
